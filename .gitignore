@@ -1,0 +1,23 @@
+# Rust
+/host-windows/target/
+**/*.rs.bk
+
+# Android / Gradle
+/client-android-tv/.gradle/
+/client-android-tv/.idea/
+/client-android-tv/local.properties
+/client-android-tv/build/
+/client-android-tv/app/build/
+*.iml
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Telemetry
+/telemetry/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/

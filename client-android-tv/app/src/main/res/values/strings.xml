@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Screener TV</string>
+    <string name="brand_title">Screener</string>
+    <string name="section_devices">Equipos</string>
+    <string name="status_online">ONLINE</string>
+    <string name="status_saved">GUARDADA</string>
+    <string name="status_scanning_short">ESCANEANDO…</string>
+    <string name="status_scanning_card_title">Buscando equipos</string>
+    <string name="status_scanning_card_sub">Escaneando tu red Wi-Fi local (UDP :47999)…</string>
+    <string name="status_empty_title">Sin equipos detectados</string>
+    <string name="status_empty_sub">Verifica que Screener Host esté activo en tu PC o usa IP manual.</string>
+    <string name="btn_connect_short">Conectar</string>
+    <string name="btn_rescan">Buscar</string>
+    <string name="btn_rescan_active">Buscando…</string>
+    <string name="btn_manual_ip">IP manual</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_close">Cerrar</string>
+    <string name="label_bitrate_short">BITRATE</string>
+    <string name="hint_action_connect">[A] Conectar</string>
+    <string name="modal_ip_title">IP manual</string>
+    <string name="hint_ip">192.168.1.50</string>
+    <string name="gamepad_none">SIN MANDO</string>
+    <string name="saved_host_name">Último PC</string>
+    <string name="saved_host_sub">Última conexión guardada</string>
+    <string name="controller_hint">LB/L1+RB/R1+LT/L2+RT/R2 (1s): HUD  •  (4x): cursor virtual  •  +View/Create+Menu/Options: salir</string>
+</resources>
